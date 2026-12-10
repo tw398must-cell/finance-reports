@@ -1,6 +1,96 @@
 {
-  "generated_at": "2026-11-11T14:25:35+09:00",
+  "generated_at": "2026-12-11T06:33:25+09:00",
   "reports": [
+    {
+      "filename": "DUK_20261211.html",
+      "name": "Duke Energy Corporation",
+      "symbol": "DUK",
+      "sector": "Utilities / 規制電力・原子力・ガス",
+      "feature": "米国の電力会社は、AIデータセンターや工場の新設で電力需要が数十年ぶりの伸びを示しています。各社は過去最大の設備投資計画を掲げる一方、電気料金の上昇に対する規制当局や政治の目も厳しくなっています。",
+      "rate": 3,
+      "datetime": "2026-12-11T06:33:11+09:00"
+    },
+    {
+      "filename": "NEE_20261211.html",
+      "name": "NextEra Energy, Inc.",
+      "symbol": "NEE",
+      "sector": "Utilities / 再生可能エネルギー・規制電力",
+      "feature": "米国の電力会社は、AIデータセンターや工場の新設で電力需要が数十年ぶりの伸びを示しています。各社は過去最大の設備投資計画を掲げる一方、電気料金の上昇に対する規制当局や政治の目も厳しくなっています。",
+      "rate": 4,
+      "datetime": "2026-12-11T06:33:11+09:00"
+    },
+    {
+      "filename": "SO_20261211.html",
+      "name": "The Southern Company",
+      "symbol": "SO",
+      "sector": "Utilities / 規制電力・原子力・ガス",
+      "feature": "米国の電力会社は、AIデータセンターや工場の新設で電力需要が数十年ぶりの伸びを示しています。各社は過去最大の設備投資計画を掲げる一方、電気料金の上昇に対する規制当局や政治の目も厳しくなっています。",
+      "rate": 4,
+      "datetime": "2026-12-11T06:33:11+09:00"
+    },
+    {
+      "filename": "ABBV_20261211.html",
+      "name": "AbbVie Inc.",
+      "symbol": "ABBV",
+      "sector": "Drug Manufacturers / 免疫・神経・がん",
+      "feature": "大手製薬業界は、主力薬の特許切れを新薬でどう補うかが最大の課題です。肥満症治療薬で急成長する企業がある一方、薬価引き下げなど米国の政策リスクも業界全体の重しになっています。",
+      "rate": 4,
+      "datetime": "2026-12-11T06:33:10+09:00"
+    },
+    {
+      "filename": "BRKA_20261211.html",
+      "name": "Berkshire Hathaway Inc. (Class A)",
+      "symbol": "BRKA",
+      "sector": "Insurance - Diversified / 保険・鉄道・電力・投資",
+      "feature": "バークシャーは保険、鉄道（BNSF）、電力、製造業などを傘下に持つ複合企業です。2026年1月にバフェット氏からグレッグ・アベル氏へCEOが交代し、巨額の手元資金をどう使うかに注目が集まっています。",
+      "rate": 4,
+      "datetime": "2026-12-11T06:33:10+09:00"
+    },
+    {
+      "filename": "COST_20261211.html",
+      "name": "Costco Wholesale Corporation",
+      "symbol": "COST",
+      "sector": "Discount Stores / 会員制倉庫型店舗",
+      "feature": "米国の小売業界では、物価高のなかで低価格と利便性を両立する大手への集中が進んでいます。ネット通販・広告・会員制といった利益率の高い事業を持つ企業ほど評価が高く、関税の動向も利益を左右しています。",
+      "rate": 3,
+      "datetime": "2026-12-11T06:33:10+09:00"
+    },
+    {
+      "filename": "HD_20261211.html",
+      "name": "The Home Depot, Inc.",
+      "symbol": "HD",
+      "sector": "Home Improvement Retail / 住宅リフォーム",
+      "feature": "住宅リフォーム市場は、住宅ローン金利の高止まりで住宅の売買が少なく、大型リフォームの需要が伸び悩んでいます。一方、プロ（業者）向けの販売やネット通販は堅調で、金利低下が業界回復のきっかけになると見られています。",
+      "rate": 3,
+      "datetime": "2026-12-11T06:33:10+09:00"
+    },
+    {
+      "filename": "MA_20261211.html",
+      "name": "Mastercard Incorporated",
+      "symbol": "MA",
+      "sector": "Credit Services / 決済ネットワーク",
+      "feature": "カード決済は世界的なキャッシュレス化で取引件数が伸び続けています。最近は不正対策やデータ分析などの付加価値サービスが成長の中心で、ステーブルコインやAIエージェントによる決済など新しい分野への投資も進んでいます。",
+      "rate": 4,
+      "datetime": "2026-12-11T06:33:10+09:00"
+    },
+    {
+      "filename": "V_20261211.html",
+      "name": "Visa Inc.",
+      "symbol": "V",
+      "sector": "Credit Services / 決済ネットワーク",
+      "feature": "カード決済は世界的なキャッシュレス化で取引件数が伸び続けています。最近は不正対策やデータ分析などの付加価値サービスが成長の中心で、ステーブルコインやAIエージェントによる決済など新しい分野への投資も進んでいます。",
+      "rate": 4,
+      "datetime": "2026-12-11T06:33:10+09:00"
+    },
+    {
+      "filename": "WMT_20261211.html",
+      "name": "Walmart Inc.",
+      "symbol": "WMT",
+      "sector": "Discount Stores / 小売・EC・広告",
+      "feature": "米国の小売業界では、物価高のなかで低価格と利便性を両立する大手への集中が進んでいます。ネット通販・広告・会員制といった利益率の高い事業を持つ企業ほど評価が高く、関税の動向も利益を左右しています。",
+      "rate": 3,
+      "datetime": "2026-12-11T06:33:10+09:00"
+    },
     {
       "filename": "7011T_20261111.html",
       "name": "三菱重工業 (Mitsubishi Heavy Industries, Ltd.)",
